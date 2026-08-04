@@ -11,5 +11,9 @@
   "dependencies": {
     "express": "^5.2.1"
   },
-  "description": ""
+  "description": "",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "tailwindcss": "^4.3.3"
+  }
 }
